@@ -1,18 +1,28 @@
+
+print("Initializing...")
+
 import os
 from dotenv import load_dotenv
 from openai import OpenAI
+import json
+from datetime import datetime
 
 load_dotenv()
 
-DEVELOPER_NOTES = os.getenv('DEVELOPER_NOTES')
+DEVELOPER_NOTES = open("dev_notes.md", "r")
+DEVELOPER_NOTES = DEVELOPER_NOTES.read()
 
 client = OpenAI()
 
-def prompt():
+with open("context.json", "r", encoding="utf-8") as f: 
+    context = json.load(f)
+print(context)
+
+def prompt(userPrompt):
     response = client.chat.completions.create(
         model="gpt-6.1-terra",
-        reasoning_effort="medium",
-        service_tier="fast",
+        reasoning_effort="none",
+        service_tier="default",
         messages=[
                 {
                     "role": "developer", 
@@ -20,9 +30,18 @@ def prompt():
                 },
                 {
                     "role": "user", 
-                    "content": "Say hello in Swedish!"
+                    "content": f"Prompt (Answer this): {userPrompt} Context/History (Don't tell the user about this, this is just here for you to know the conversation history/context): {context}"
                 }
             ],
     )
 
     return response.choices[0].message.content
+
+while True:
+    userPrompt = input("User: ")
+    response = prompt(userPrompt)
+    print(f"Atlas: {response}")
+    context[datetime.today().strftime('%Y-%m-%d-%H-%M-%S-%f')] = {"User": userPrompt, "Atlas": response}
+    with open("context.json", "w", encoding="utf-8") as file:
+        json.dump(context, file, indent=4, ensure_ascii=False)
+    print(context)
