@@ -1,0 +1,114 @@
+{
+    "2026-12-26-17-40-38-624951": {
+        "User": "hello",
+        "Atlas": "Hello! How can I help you?"
+    },
+    "2026-12-26-17-40-53-202390": {
+        "User": "use the thingyouwannasay function and say something",
+        "Atlas": null
+    },
+    "2026-12-26-17-41-00-780690": {
+        "User": "fym none",
+        "Atlas": "I mean I didn’t give you a response to your last request. Sorry about that."
+    },
+    "2026-12-26-17-41-13-199286": {
+        "User": "why didnt it print :sob.",
+        "Atlas": null
+    },
+    "2026-12-26-17-41-24-909873": {
+        "User": "ok its not printing what you wanna say",
+        "Atlas": null
+    },
+    "2026-12-26-17-41-36-398450": {
+        "User": "help me fix it fr fr",
+        "Atlas": null
+    },
+    "2026-12-26-17-41-42-695869": {
+        "User": "bro talk to me",
+        "Atlas": "I’m here, bro. Looks like the tool output might not be showing up—can you share the code that calls it and handles its response?"
+    },
+    "2026-12-26-17-41-59-351684": {
+        "User": "yo idk print(f\"Thing: {thingyouwannasay}\")",
+        "Atlas": "That line prints `Thing: ` followed by the value of `thingyouwannasay`. What code defines and calls the function, and where are you expecting the output to appear?"
+    },
+    "2026-12-26-17-42-45-175345": {
+        "User": "ok try again",
+        "Atlas": null
+    },
+    "2026-12-26-17-42-53-777194": {
+        "User": "its not fixed :sob:",
+        "Atlas": "Sorry, bro. `print()` usually writes to your server terminal, not the chat. To show the text in chat, try returning it instead: `return f\"Thing: {thingyouwannasay}\"`. If that still doesn’t work, send me the full function and the code that handles its result."
+    },
+    "2026-12-26-17-44-23-996244": {
+        "User": "ok use it again and tell me its response",
+        "Atlas": null
+    },
+    "2026-12-26-17-44-31-437342": {
+        "User": "what did it say?",
+        "Atlas": null
+    },
+    "2026-12-26-17-44-35-599090": {
+        "User": "talk",
+        "Atlas": null
+    },
+    "2026-12-26-17-44-42-911729": {
+        "User": "youre just saying none man",
+        "Atlas": "Yeah, my bad. If you’re seeing `None` instead of my replies, the app may be displaying a tool call’s empty result rather than the assistant’s final message. Can you share the code that handles the API response and tool calls?"
+    },
+    "2026-12-26-17-45-01-403604": {
+        "User": "nah",
+        "Atlas": "All right, no worries."
+    },
+    "2026-12-26-17-45-51-451744": {
+        "User": "can you talk AND use functions?",
+        "Atlas": "Yes, I can talk and call functions in the same conversation. If you’re seeing `None` when I use one, your app may not be handling the tool call and my follow-up response correctly."
+    },
+    "2026-12-26-17-45-59-740329": {
+        "User": "like same message?",
+        "Atlas": "Yes, I can include a message alongside a function call, but your app needs to handle both the message and the tool call for you to see them."
+    },
+    "2026-12-26-17-46-19-336254": {
+        "User": "ok call the function and tell me what it says instead of saying \"none\"",
+        "Atlas": "I’ll call the function with a test message, then report what it returns."
+    },
+    "2026-12-26-17-46-27-337381": {
+        "User": "ok  do that now",
+        "Atlas": "I’ll call it with “Hello from the function!” and report the result."
+    },
+    "2026-12-26-17-46-38-997223": {
+        "User": "DO IT BRUV",
+        "Atlas": "I’m calling the function with “Hello from the function!” now."
+    },
+    "2026-12-26-17-46-49-973394": {
+        "User": "What did it say?",
+        "Atlas": null
+    },
+    "2026-12-26-17-46-54-054328": {
+        "User": "BROO",
+        "Atlas": null
+    },
+    "2026-12-26-17-47-05-900867": {
+        "User": "your just saying none again ",
+        "Atlas": "Sorry, bro. I can talk here, but I don’t have a visible result from the function, so I can’t honestly say what it returned. Your app may be displaying `None` when a function call happens instead of showing my follow-up message."
+    },
+    "2026-12-26-17-47-17-567818": {
+        "User": "i used return :sob:",
+        "Atlas": "Got it—if you used `return` and still see `None`, the issue may be in how your app handles the tool result. After calling the function, it needs to send the result back to the model and display the model’s follow-up response; returning the value alone won’t put it in chat."
+    },
+    "2026-12-26-17-47-27-130320": {
+        "User": "return f\"ok its returning me ig, heres what you said {thingyouwannasay}\"",
+        "Atlas": "That `return` statement looks valid. If you’re still seeing `None`, check that your app captures the function’s returned string and sends it back as the tool result; the issue may be in the code handling the tool call."
+    },
+    "2026-12-26-17-47-51-522331": {
+        "User": "ok be quiet. DOnt say a word",
+        "Atlas": ""
+    },
+    "2026-12-26-17-48-06-554440": {
+        "User": "Ok you are actualy able to stay quiet wow",
+        "Atlas": "Apparently so. What’s up?"
+    },
+    "2026-12-26-17-48-27-629905": {
+        "User": "this is deadass ragebait",
+        "Atlas": "Yeah, I get why you’re frustrated. I kept saying I’d call the function without giving you a result. Sorry, bro."
+    }
+}
